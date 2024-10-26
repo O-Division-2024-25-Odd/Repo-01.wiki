@@ -1,1 +1,0 @@
-Info about the team members and guide
