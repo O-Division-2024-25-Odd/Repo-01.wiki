@@ -628,7 +628,7 @@ href="file:///C:\Users\hp\AppData\Local\Temp\msohtmlclip1\01\clip_colorschememap
    Name="List Table 7 Colorful Accent 6"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+Spandana solapur
 <!--
  /* Font Definitions */
  @font-face
@@ -659,7 +659,7 @@ href="file:///C:\Users\hp\AppData\Local\Temp\msohtmlclip1\01\clip_colorschememap
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:3 0 0 0 1 0;}
- /* Style Definitions */
+ 
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
 	mso-style-qformat:yes;
