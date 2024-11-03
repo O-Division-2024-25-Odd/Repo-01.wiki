@@ -765,7 +765,7 @@ table.MsoTableGrid
 
 <p class=MsoNormal><span style='font-size:16.0pt;line-height:107%'><o:p></o:p></span></p>
 
-
+****
 NO | Link   of videos | Electronic   items used | Mechanical   items used | Summary
 -- | -- | -- | -- | --
 1 | https://www.youtube.com/watch?v=ZIW4XU6Wm8Q&t=90s | Phone | Tripod   stand, shoe | Basics   of photogrammetry and ease to use it using software and mobile.
