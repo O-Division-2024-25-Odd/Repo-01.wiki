@@ -1,3 +1,6 @@
+## Noel Mascarenhas
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -638,7 +641,7 @@ href="file:///C:/Users/NOELMA~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -705,9 +708,9 @@ href="file:///C:/Users/NOELMA~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -754,7 +757,6 @@ table.MsoTableGrid
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
 	mso-fareast-language:EN-US;}
-</style>
 <![endif]-->
 </head>
 
